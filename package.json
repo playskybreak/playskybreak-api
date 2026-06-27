@@ -1,0 +1,24 @@
+{
+  "name": "playskybreak-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SKYBREAK ($SKYB) backend — leaderboard + AI mission debrief",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsc --watch & node --watch dist/server.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.1",
+    "@supabase/supabase-js": "^2.45.4",
+    "fastify": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3"
+  }
+}
